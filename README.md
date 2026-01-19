@@ -1,7 +1,7 @@
 # Automated Product Logger
 ## Status - Finalizado
 
-Este projeto contém um script automatizado que registra produtos em um site fictício da empresa Hashtag Treinamentos.
+Este projeto contém um script automatizado que registra produtos em um site fictício da empresa Hashtag Treinamentos através do Google Chrome.
 
 ## Features
 
